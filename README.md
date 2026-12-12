@@ -29,7 +29,7 @@ Docker, tests automatisés et déploiement continu.
 > Projet 5 de la formation **AI Engineer** d'OpenClassrooms.
 > Le scénario (entreprise Futurisys) est pédagogique. Le modèle est un Random
 > Forest issu du projet 4 :
-> [analyse de l'attrition](https://github.com/Christophe-Ringot/projet_04_OC).
+> [analyse de l'attrition](https://github.com/Christophe-Ringot/OC_P4_Analyse_Attrition).
 
 ## Sommaire
 
@@ -142,8 +142,8 @@ Les trois tables `extrait_*` contiennent les données RH d'origine. La table
 
 ```bash
 git lfs install
-git clone https://github.com/Christophe-Ringot/Oc_p5_deploy.git
-cd Oc_p5_deploy
+git clone https://github.com/Christophe-Ringot/OC_P5_API_Prediction_Demissions.git
+cd OC_P5_API_Prediction_Demissions
 ```
 
 ### 2. Option A : avec Docker et PostgreSQL
